@@ -1,6 +1,6 @@
 # Calculating galactic rotation curves from potentials
 
-This notebook demonstrates the calculation of galactic rotation curves for different gravitational potentials.
+This package demonstrates the calculation of galactic rotation curves for different gravitational potentials.
 
 
 ## Rotation Curve
