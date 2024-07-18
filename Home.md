@@ -69,3 +69,5 @@ Below iteractive plots of the galactic rotation curves are plotted.
 
 
 ![plot_10 0_10 0_10 0_10 0](https://github.com/user-attachments/assets/d0f2c194-2dd8-4b6e-bcc1-8ade6bf33c8b)
+![plot_20 0_30 0_10 0_5 0](https://github.com/user-attachments/assets/e10b20fb-427d-4580-8bca-d4753fda73f7)
+
