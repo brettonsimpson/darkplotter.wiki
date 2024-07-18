@@ -14,6 +14,11 @@ $$
 $v(r)$ is the rotation velocity as a function of the radial distance $r$ and $\Phi(r)$ is the gravitational potential.
 
 
+## Galactic potentials
+
+We examine four cases of galactic potentials $Φ(r)$, namely Navarro-Frenk-White (NFW), Hernquist, Plummer and Plummer. Their mathematical formulae are given below. In all of them, we make the approximation that the mass of the Milky Way is kept constant as a function of radial distance ($M(r)=M$).
+
+
 ## Navarro-Frenk-White (NFW) Potential
 
 The NFW potential is given by:
