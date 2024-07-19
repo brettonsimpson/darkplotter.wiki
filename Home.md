@@ -65,7 +65,7 @@ where $a$ is the scale radius.
 
 ## Observational data
 
-Observational data of the galactic rotation curve are extracted.
+Observational data of the galactic rotation curve are extracted from Ou et al. 2024.
 
 
 ## Plotting
